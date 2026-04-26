@@ -1,0 +1,5 @@
+[
+  {"id":"pos","name":"Positive","description":"Positive sentiment","shortcut":"p"},
+  {"id":"neg","name":"Negative","description":"Negative sentiment","shortcut":"n"},
+  {"id":"neu","name":"Neutral","description":"Neutral sentiment","shortcut":"u"}
+]
